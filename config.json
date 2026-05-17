@@ -1,0 +1,7 @@
+{
+  "PortName": "COM3",
+  "BaudRate": 9600,
+  "ThresholdLow": 10.0,
+  "ThresholdHigh": 35.0,
+  "BeepEnabled": true
+}
